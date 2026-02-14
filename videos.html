@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Video Moments</title>
+<style>
+body{margin:0;background:#2c3e50;color:white;text-align:center;}
+nav{background:black;padding:15px;}
+nav a{color:white;margin:0 15px;text-decoration:none;}
+.video-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+padding:40px;
+}
+video{
+width:100%;
+border-radius:15px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="gallery.html">Photos</a>
+<a href="secret.html">Secret</a>
+</nav>
+
+<h1>🎥 Video Moments</h1>
+
+<div class="video-grid">
+<video controls src="video1.mp4"></video>
+<video controls src="video2.mp4"></video>
+<video controls src="video3.mp4"></video>
+</div>
+
+</body>
+</html>
